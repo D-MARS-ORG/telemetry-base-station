@@ -1,0 +1,8 @@
+# Copy to firebase_config.yml (git-ignored) and fill in your Firebase project values.
+api_key: <firebase-web-api-key>
+auth_domain: <project-id>.firebaseapp.com
+database_url: https://<project-id>.firebaseio.com
+storage_bucket: <project-id>.appspot.com
+service_account: /opt/dmars/service-account.json
+email: <basestation-user-email>
+password: <basestation-user-password>
