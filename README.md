@@ -30,7 +30,7 @@ Example:
 
 1. Set MQTT configuration at `mqtt_config.yml`
 2. Place Firebase serviceAccount JSON file in a known location.
-3. Set Firebase configuration at `firebase_config.yml`
+3. Copy `src/firebase_config.example.yml` to `firebase_config.yml` (git-ignored) and fill in your Firebase values
 4. Set Basestation configuration at `basestation_config.yml`
 5. Run the MQTT broker:
 ```
